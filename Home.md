@@ -1,0 +1,3 @@
+Welcome to the depot-guitares wiki!
+
+Je veux voir à quoi ce wiki ressemble...
